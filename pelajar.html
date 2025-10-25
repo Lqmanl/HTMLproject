@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Output</title>
+  <style>
+    .box {
+      border: 1px solid blue;
+      padding: 15px;
+      width: 300px;
+      margin-top: 20px;
+    }
+    .note {
+      color: red;
+      font-style: italic;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>JavaScript Output</h1>
+
+  <script>
+    // Declare variables
+    let firstName = "Zulhilmi Faiz";
+    let lastName = "Mohd Zaid";
+    let age = 19;
+    let student = true;
+    let hobbies = ["reading", "traveling", "cooking"];
+
+    // Write output into the webpage
+    document.write("<div class='box'>");
+    document.write("First Name: " + firstName + "<br>");
+    document.write("Last Name: " + lastName + "<br>");
+    document.write("Age: " + age + "<br>");
+    document.write("Student: " + student + "<br>");
+    document.write("Hobbies: " + hobbies.join(", "));
+    document.write("</div>");
+  </script>
+
+  <p class="note">*Submit this assignment into Classroom</p>
+</body>
+</html>
